@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://kit.fontawesome.com/12d884e548.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <a href="#header" id="top"><i class="fa-solid fa-circle-up"></i></a>
+    <!-- ------------Header------------  -->
+    <div id="header">
+      <div class="container">
+        <nav>
+          <i class="fa-solid fa-bars menu" onclick="openmenu()"></i>
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+        </nav>
+        <div class="header-text">
+          <h1>Hi there,<br />I'm <span>Khushi Priya.</span></h1>
+          <span id="element">Web Developer</span><br />
+          <a href="https://github.com/khushi-priya" class="github"
+            ><i class="fa-brands fa-github"></i>Github</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- ----------About--------------  -->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          
+          <div class="about-col-1">
+            <div class="about-card">
+
+                <div class="profile-header">
+               
+                <h2>Khushi Priya</h2>
+                <p>Web Developer • CSE Student</p>
+                </div>
+
+                <div class="profile-desc">
+                <p>
+                    I enjoy building clean, scalable web applications and solving
+                    real-world problems using modern web technologies.
+                </p>
+                </div>
+
+                <div class="profile-stats">
+                <!-- <div>
+                    <h3>1+</h3>
+                    <span>Years Coding</span>
+                </div> -->
+                <div>
+                    <h3>400+</h3>
+                    <span>DSA Problems</span>
+                </div>
+                <div>
+                    <h3>10+</h3>
+                    <span>Projects</span>
+                </div>
+                </div>
+
+            </div>
+            </div>
+
+
+          <div class="about-col-2">
+            <h1 class="sub-title"><i class="fas fa-user-alt"></i> About me</h1>
+            <p>
+              I am a computer science student pursuing B.Tech. from JSSATE-N. I
+              am specialized in DSA with C++, have solved 400+ problems on
+              leetcode. I have also developed skills in MERN
+              Stack Web development with many personal projects.
+            </p>
+            <div class="about_btn">
+              <a href="files/khushi.pdf" download class="btn2"
+                ><i class="fa-solid fa-download"></i> Resume</a
+              >
+              <a
+                href="https://www.linkedin.com/in/khushi-priya-32950325a/"
+                class="btn2"
+                ><i class="fa-brands fa-linkedin"></i> Linkedin</a
+              >
+              <a
+                href="https://leetcode.com/u/khushipriya056/"
+                class="btn2"
+                ><i class="fa-solid fa-code"></i>Leetcode</a
+              >
+            </div>
+
+            <div class="tab-titles">
+              <p
+                class="tab-links active-link"
+                onclick="opentab('education')"
+                id="font"
+              >
+                Education
+              </p>
+                <p
+                class="tab-links"
+                onclick="opentab('certifications')"
+                id="font"
+              >
+                Certifications
+              </p>
+            </div>
+            <div class="tab-contents active-tab" id="education">
+              <ul>
+                <li>
+                  <div class="tab_head">
+                    <span>B.Tech(CSE)</span><br />
+                    <p class="">2022-2026</p>
+                  </div>
+                  <div class="tab_head">
+                    JSS Academy of Technical Education, Noida
+                    
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="certifications">
+              <ul>
+                <li>
+                  <div class="tab_head"><span>Full Stack Developer</span><br /></div>
+                  Apna College
+                </li>
+                <li>
+                  <div class="tab_head">
+                    <span> Data Structures and Algorithm </span
+                    ><br />
+                  </div>
+                  Geeks For Geeks
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+
+    <!-- -----------------------Skills--------------------- -->
+    <div id="skills" class="skills">
+      <div class="container">
+        <h2 class="sub-title pro">
+          <i class="fas fa-laptop-code"></i> My Skills
+        </h2>
+
+        <div class="s_container">
+          <div class="row" id="skillsContainer"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ------------------Projects-------------------  -->
+    <div id="projects">
+      <div class="container">
+        <h1 class="sub-title pro">
+          <i class="fas fa-laptop-code"></i> My Projects
+        </h1>
+        <div class="wrap">
+          <img src="img/left-arrow.png" id="backBtn" />
+          <div class="work-list">
+            <div class="div2">
+              <div class="work">
+                <img src="img/ai-saas.webp" alt="SaaS-AI" />
+                <div class="layer">
+                  <h3>SaaS-AI</h3>
+                  <p>
+                    Developed a SaaS-based AI content generation platform that helps 
+                    users create high-quality content such as blogs, social media posts, 
+                    and marketing copy using AI.
+                  </p>
+                  <a href="https://multimindai.vercel.app/" target="_blank"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="work">
+                <img src="img/blog.jpg" alt="blogstream" />
+                <div class="layer">
+                  <h3>Blog-Stream Platform</h3>
+                  <p>
+                   Developed a full-stack blogging web application using React, Node.js,
+                    Express, and MongoDB, enabling users to create,
+                    edit, delete, and view blogs with authentication
+                  </p>
+                  <a href="https://blog-iq.vercel.app/#%23" target="_blank"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="work">
+                <img src="img/aiimage.jpg" alt="aiimage" />
+                <div class="layer">
+                  <h3>AI-Image Generator</h3>
+                  <p>
+                    Built an AI image generation app enabling text-to-image 
+                    conversion and instant multi-variation regeneration.
+                     Integrated AI masking for selective object removal and 
+                     fine-grained image editing
+                  </p>
+                  <a href="https://ai-image-generate-1.onrender.com/" target="_blank"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="div2 lower">
+              <div class="work">
+                <img src="img/restaurant.jpg" alt="restaurant" />
+                <div class="layer">
+                  <h3>Restaurant Website</h3>
+                  <p>
+                    Developed a responsive restaurant web app with dynamic menu, 
+                    cart functionality, and real-time order management.
+                     Integrated Firebase for authentication, database management, 
+                     and secure user login via Google.
+                  </p>
+                  <a href="https://resturant-tw35.vercel.app/" target="_blank"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="work">
+                <img src="img/weather.jpg" alt="WeatherApp" />
+                <div class="layer">
+                  <h3>Weather App</h3>
+                  <p>
+                    Developed a weather application that fetches real-time weather 
+                    data using an API and displays temperature, 
+                    humidity, and conditions with a responsive UI.
+                  </p>
+                  <a
+                    href="https://khushi-priya.github.io/WeatherApp/"
+                    target="_blank"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img src="img/right-arrow.png" id="nextBtn" />
+        </div>
+        <a href="https://github.com/khushi-priya" class="btn"
+          >See more<i class="fa-solid fa-circle-arrow-right"></i
+        ></a>
+      </div>
+    </div>
+
+    <!-- -----------Contact--------  -->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Get in Touch</h1>
+            <p><i class="fa-solid fa-envelope"></i>khushipriya056@gmail.com</p>
+            <p><i class="fa-brands fa-linkedin"></i></i><a href="https://www.linkedin.com/in/khushi-priya-32950325a/" style="color: white;">khushi-priya-32950325a</a></p>
+            <a href="files/khushi.pdf" download class="btn btn2"
+              ><i class="fa-solid fa-download"></i>Download Resume</a
+            >
+          </div>
+          <div class="contact-right">
+            <form
+              action="https://api.web3forms.com/submit"
+              method="POST"
+              autocomplete="off"
+            >
+              <input
+                type="hidden"
+                name="access_key"
+                value="d88b79bb-59c0-43bd-a49e-777e388013f4"
+              />
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Email Address"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="3"
+                placeholder="Your Message"
+              ></textarea>
+              <button class="btn btn2" type="submit">
+                <i class="fa-solid fa-paper-plane"></i>Send Message
+              </button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>Made with <i class="fa-solid fa-heart"></i> by Khushi Priya</p>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

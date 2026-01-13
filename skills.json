@@ -1,0 +1,77 @@
+[
+  {
+    "name": "C",
+    "icon": "https://img.icons8.com/color/96/000000/c-programming.png",
+    "bgColor": "#1E90FF"
+  },
+  {
+    "name": "C++",
+    "icon": "https://img.icons8.com/color/96/000000/c-plus-plus-logo.png",
+    "bgColor": "#4682B4"
+  },
+  {
+    "name": "HTML",
+    "icon": "https://img.icons8.com/color/96/000000/html-5.png",
+    "bgColor": "#FF8C00"
+  },
+  {
+    "name": "CSS",
+    "icon": "https://img.icons8.com/color/96/000000/css3.png",
+    "bgColor": "#1E90FF"
+  },
+  {
+    "name": "JavaScript",
+    "icon": "https://img.icons8.com/color/96/000000/javascript.png",
+    "bgColor": "#FFD700"
+  },
+  {
+    "name": "Bootstrap",
+    "icon": "https://img.icons8.com/color/96/000000/bootstrap.png",
+    "bgColor": "#6A5ACD"
+  },
+  {
+    "name": "TailwindCSS",
+    "icon": "https://img.icons8.com/color/96/000000/tailwindcss.png",
+    "bgColor": "#38B2AC"
+  },
+  {
+    "name": "SASS",
+    "icon": "https://img.icons8.com/color/96/000000/sass.png",
+    "bgColor": "#C963FF"
+  },
+  {
+    "name": "GitHub",
+    "icon": "https://img.icons8.com/ios-glyphs/96/ffffff/github.png",
+    "bgColor": "#333333"
+  },
+  {
+    "name": "ReactJS",
+    "icon": "https://img.icons8.com/color/96/000000/react-native.png",
+    "bgColor": "#61DAFB"
+  },
+  {
+    "name": "Redux",
+    "icon": "https://img.icons8.com/color/96/000000/redux.png",
+    "bgColor": "#764ABC"
+  },
+  {
+    "name": "Firebase",
+    "icon": "https://img.icons8.com/color/96/000000/firebase.png",
+    "bgColor": "#FFCA28"
+  },
+  {
+    "name": "NodeJS",
+    "icon": "https://img.icons8.com/color/96/000000/nodejs.png",
+    "bgColor": "#3C873A"
+  },
+  {
+    "name": "ExpressJS",
+    "icon": "https://img.icons8.com/color/96/000000/express-js.png",
+    "bgColor": "#6c757d"
+  },
+  {
+    "name": "MongoDB",
+    "icon": "https://img.icons8.com/color/96/000000/mongodb.png",
+    "bgColor": "#47A248"
+  }
+]
